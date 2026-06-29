@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Suelo
+  - 
+  - Enemigos
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: 'FONDO '
+    uniqueID: 2828225855
+    locked: 0
+  - name: FONDO 1
+    uniqueID: 1672153349
+    locked: 0
+  - name: FONDO 2
+    uniqueID: 2330742503
+    locked: 0
+  - name: FONDO 3
+    uniqueID: 2838811809
+    locked: 0
+  - name: FONDO 4
+    uniqueID: 306355311
+    locked: 0
+  - name: FONDO 5
+    uniqueID: 1155289289
+    locked: 0
+  - name: FONDO 6
+    uniqueID: 2283875147
+    locked: 0
+  - name: FONDO 7
+    uniqueID: 2034902583
+    locked: 0
+  - name: FONDO 8
+    uniqueID: 2629119825
+    locked: 0
+  - name: PERSONAJE
+    uniqueID: 2163904651
+    locked: 0
+  - name: UI
+    uniqueID: 3184497267
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []

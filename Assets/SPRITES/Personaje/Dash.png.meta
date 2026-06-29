@@ -1,0 +1,468 @@
+fileFormatVersion: 2
+guid: c9adc910d5dfe954b97c2b278d5b4f2c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8963824647327598671
+    second: "Dise\xF1o sin t\xEDtulo (5)_0"
+  - first:
+      213: 3239057030290872206
+    second: "Dise\xF1o sin t\xEDtulo (5)_1"
+  - first:
+      213: -3443632177140644705
+    second: "Dise\xF1o sin t\xEDtulo (5)_2"
+  - first:
+      213: -2258538713891320223
+    second: "Dise\xF1o sin t\xEDtulo (5)_3"
+  - first:
+      213: 2197511032119135041
+    second: "Dise\xF1o sin t\xEDtulo (5)_4"
+  - first:
+      213: -3955003004754347827
+    second: "Dise\xF1o sin t\xEDtulo (5)_5"
+  - first:
+      213: -6565831462974894312
+    second: "Dise\xF1o sin t\xEDtulo (5)_6"
+  - first:
+      213: 4491381776463012626
+    second: "Dise\xF1o sin t\xEDtulo (5)_7"
+  - first:
+      213: -3407020231442413270
+    second: "Dise\xF1o sin t\xEDtulo (5)_8"
+  - first:
+      213: -2780315303691424499
+    second: "Dise\xF1o sin t\xEDtulo (5)_9"
+  - first:
+      213: 1327428100410986295
+    second: "Dise\xF1o sin t\xEDtulo (5)_10"
+  - first:
+      213: -2500819890371700572
+    second: "Dise\xF1o sin t\xEDtulo (5)_11"
+  - first:
+      213: 5981870014051909725
+    second: "Dise\xF1o sin t\xEDtulo (5)_12"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1750
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Dise\xF1o sin t\xEDtulo (5)_0"
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 3790
+        width: 813
+        height: 857
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7b523c9f81a9380800000000000000
+      internalID: -8963824647327598671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dise\xF1o sin t\xEDtulo (5)_1"
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 3794
+        width: 987
+        height: 849
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8718b1353173fc20800000000000000
+      internalID: 3239057030290872206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dise\xF1o sin t\xEDtulo (5)_2"
+      rect:
+        serializedVersion: 2
+        x: 2388
+        y: 3787
+        width: 931
+        height: 1149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f944d60b7c2c530d0800000000000000
+      internalID: -3443632177140644705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dise\xF1o sin t\xEDtulo (5)_3"
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2530
+        width: 1012
+        height: 1136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e4a07810f08a0e0800000000000000
+      internalID: -2258538713891320223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dise\xF1o sin t\xEDtulo (5)_4"
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 2530
+        width: 1097
+        height: 1127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b867b04a02f7e10800000000000000
+      internalID: 2197511032119135041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dise\xF1o sin t\xEDtulo (5)_5"
+      rect:
+        serializedVersion: 2
+        x: 2224
+        y: 2524
+        width: 1098
+        height: 980
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8b300c8b10d19c0800000000000000
+      internalID: -3955003004754347827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dise\xF1o sin t\xEDtulo (5)_6"
+      rect:
+        serializedVersion: 2
+        x: 2748
+        y: 3484
+        width: 55
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f4c4a521b71e4a0800000000000000
+      internalID: -6565831462974894312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dise\xF1o sin t\xEDtulo (5)_7"
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1304
+        width: 1216
+        height: 1114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213adb8ede7945e30800000000000000
+      internalID: 4491381776463012626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dise\xF1o sin t\xEDtulo (5)_8"
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 1288
+        width: 1032
+        height: 1105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a294e429625d7b0d0800000000000000
+      internalID: -3407020231442413270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dise\xF1o sin t\xEDtulo (5)_9"
+      rect:
+        serializedVersion: 2
+        x: 2562
+        y: 1286
+        width: 818
+        height: 1108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0de3e746f55a69d0800000000000000
+      internalID: -2780315303691424499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dise\xF1o sin t\xEDtulo (5)_10"
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 72
+        width: 740
+        height: 1152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f4ed503d8fb6210800000000000000
+      internalID: 1327428100410986295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dise\xF1o sin t\xEDtulo (5)_11"
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 75
+        width: 688
+        height: 1069
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8d9234f8d4b4dd0800000000000000
+      internalID: -2500819890371700572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Dise\xF1o sin t\xEDtulo (5)_12"
+      rect:
+        serializedVersion: 2
+        x: 2601
+        y: 38
+        width: 750
+        height: 1098
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d500020a51fd30350800000000000000
+      internalID: 5981870014051909725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Dise\xF1o sin t\xEDtulo (5)_0": -8963824647327598671
+      "Dise\xF1o sin t\xEDtulo (5)_1": 3239057030290872206
+      "Dise\xF1o sin t\xEDtulo (5)_10": 1327428100410986295
+      "Dise\xF1o sin t\xEDtulo (5)_11": -2500819890371700572
+      "Dise\xF1o sin t\xEDtulo (5)_12": 5981870014051909725
+      "Dise\xF1o sin t\xEDtulo (5)_2": -3443632177140644705
+      "Dise\xF1o sin t\xEDtulo (5)_3": -2258538713891320223
+      "Dise\xF1o sin t\xEDtulo (5)_4": 2197511032119135041
+      "Dise\xF1o sin t\xEDtulo (5)_5": -3955003004754347827
+      "Dise\xF1o sin t\xEDtulo (5)_6": -6565831462974894312
+      "Dise\xF1o sin t\xEDtulo (5)_7": 4491381776463012626
+      "Dise\xF1o sin t\xEDtulo (5)_8": -3407020231442413270
+      "Dise\xF1o sin t\xEDtulo (5)_9": -2780315303691424499
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
